@@ -46,5 +46,3 @@ streamlit run streamlit-app.py
 Once the app launches, open the provided local URL in your browser to interact with the model through Streamlit.
 
 ---
-
-Would you like me to add a short “**How It Works**” section (diagram-style or text summary) to include in your README as well? It can help people quickly understand the architecture (Streamlit → Ollama API → Model).
